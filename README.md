@@ -2,6 +2,12 @@
 
 Firmware 0.6.2 for an ESP32, a DRV8833 bridge and a two-wire LED string with opposite polarities. It provides an English/Czech web interface, MQTT / Home Assistant integration, solar scheduling and passive short-circuit detection. The default alias is `ledpasek02`; changing it also changes DHCP, mDNS, fallback Wi-Fi and MQTT naming.
 
+[![The light controller with the brightness slider and a list of lighting effects](docs/previews/esp-christmas-lights.webp)](docs/previews/esp-christmas-lights.webp)
+
+_Web interface with sample data. Adjust the brightness and choose a lighting effect._
+
+[Browse the full project catalog](https://github.com/Jirkas-prog/Jirkas-prog/blob/main/catalog.md)
+
 ## English and Czech
 
 Choose **EN** or **CZ** in the header. The first visit follows the browser language (Czech for `cs`, otherwise English), and the choice is remembered in that browser. Switching preserves unsaved settings, selected files and open sections. It sends no command to the board. Device aliases, network names, MQTT topics, input values and raw JSON examples remain literal. Both languages cover protection, calibration, diagnostics, scheduling and update messages.
