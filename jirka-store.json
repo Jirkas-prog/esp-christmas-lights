@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "id": "vanocni-svetylka",
+      "name": "ESP Christmas Lights",
+      "category": "esp32",
+      "description": "Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT.",
+      "version": "0.6.2",
+      "kind": "link",
+      "repository": "https://github.com/Jirkas-prog/esp-christmas-lights",
+      "installUrl": "https://github.com/Jirkas-prog/esp-christmas-lights#build-install-and-verify",
+      "iconUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-christmas-lights/main/store/vanocni-svetylka/icon.png",
+      "screenshotUrl": "https://raw.githubusercontent.com/Jirkas-prog/esp-christmas-lights/main/store/vanocni-svetylka/preview.jpg"
+    }
+  ]
+}
