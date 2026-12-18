@@ -4,8 +4,10 @@
     {
       "id": "vanocni-svetylka",
       "name": "ESP Christmas Lights",
+      "nameEn": "ESP Christmas Lights",
       "category": "esp32",
       "description": "Ovládání světelného řetězu, efektů, jasu a časového plánu z webu a přes MQTT.",
+      "descriptionEn": "Control a two-wire LED string from a web browser or over MQTT. Adjust brightness, choose effects and set a schedule.",
       "version": "0.6.2",
       "kind": "link",
       "repository": "https://github.com/Jirkas-prog/esp-christmas-lights",
